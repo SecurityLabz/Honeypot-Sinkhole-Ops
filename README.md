@@ -33,7 +33,7 @@
 
 ### CIS Top 10 Quarterly Malware Workflow
 
-Each quarter, the [Center for Internet Security (CIS)](https://www.cisecurity.org/) publishes its top malware families observed across MS-ISAC member organizations. This report drives the sinkhole's targeting cycle.
+Each quarter, the [Center for Internet Security (CIS)]([https://www.cisecurity.org/](https://www.cisecurity.org/insights/blog/top-10-malware-q4-2025)) publishes its top malware families observed across MS-ISAC member organizations. This report drives the sinkhole's targeting cycle.
 
 **Workflow:**
 
