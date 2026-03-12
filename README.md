@@ -305,7 +305,7 @@ Cowrie presents a fully emulated SSH/SFTP service on port 22 (via iptables DNAT 
 
 ```bash
 iptables -t nat -A PREROUTING -p tcp --dport 22 \
-  ! -s <MGMT_IP> -j DNAT --to-destination 127.0.0.1:2222
+  -j DNAT --to-destination 127.0.0.1:2222
 ```
 
 **Data captured per session:**
